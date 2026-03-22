@@ -1,0 +1,20 @@
+{
+  "name": "TFAC Store",
+  "short_name": "TFAC",
+  "start_url": "/PHP/Introduction/MyStore/index.php",
+  "display": "standalone",
+  "background_color": "#0B0E14",
+  "theme_color": "#A855F7",
+  "icons": [
+    {
+      "src": "https://via.placeholder.com/192/A855F7/FFFFFF?text=TFAC",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://via.placeholder.com/512/A855F7/FFFFFF?text=TFAC",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
